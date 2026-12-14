@@ -1,4 +1,4 @@
-from wagtail.contrib.modeladmin.options import (
+from wagtail_modeladmin.options import (
     ModelAdmin, ModelAdminGroup, modeladmin_register)
 
 from bakerydemo.breads.models import Country, BreadIngredient, BreadType

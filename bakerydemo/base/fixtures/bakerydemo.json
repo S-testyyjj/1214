@@ -1139,28 +1139,28 @@
   }
 },
 {
-  "model": "wagtailsearch.query",
+  "model": "wagtailsearchpromotions.query",
   "pk": 1,
   "fields": {
     "query_string": "chocolate"
   }
 },
 {
-  "model": "wagtailsearch.query",
+  "model": "wagtailsearchpromotions.query",
   "pk": 2,
   "fields": {
     "query_string": "london"
   }
 },
 {
-  "model": "wagtailsearch.query",
+  "model": "wagtailsearchpromotions.query",
   "pk": 3,
   "fields": {
     "query_string": "circus"
   }
 },
 {
-  "model": "wagtailsearch.querydailyhits",
+  "model": "wagtailsearchpromotions.querydailyhits",
   "pk": 1,
   "fields": {
     "query": 1,
@@ -1169,7 +1169,7 @@
   }
 },
 {
-  "model": "wagtailsearch.querydailyhits",
+  "model": "wagtailsearchpromotions.querydailyhits",
   "pk": 2,
   "fields": {
     "query": 2,
@@ -1178,7 +1178,7 @@
   }
 },
 {
-  "model": "wagtailsearch.querydailyhits",
+  "model": "wagtailsearchpromotions.querydailyhits",
   "pk": 3,
   "fields": {
     "query": 3,
@@ -1455,7 +1455,7 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "add"
+    "permission": ["add_page", "wagtailcore", "page"]
   }
 },
 {
@@ -1466,7 +1466,7 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "edit"
+    "permission": ["change_page", "wagtailcore", "page"]
   }
 },
 {
@@ -1477,7 +1477,7 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "publish"
+    "permission": ["publish_page", "wagtailcore", "page"]
   }
 },
 {
@@ -1488,7 +1488,7 @@
       "Editors"
     ],
     "page": 1,
-    "permission_type": "add"
+    "permission": ["add_page", "wagtailcore", "page"]
   }
 },
 {
@@ -1499,7 +1499,7 @@
       "Editors"
     ],
     "page": 1,
-    "permission_type": "edit"
+    "permission": ["change_page", "wagtailcore", "page"]
   }
 },
 {
@@ -1510,13 +1510,14 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "lock"
+    "permission": ["lock_page", "wagtailcore", "page"]
   }
 },
 {
   "model": "wagtailcore.page",
   "pk": 1,
   "fields": {
+    "locale": 1,
     "path": "0001",
     "depth": 1,
     "numchild": 1,
@@ -1546,6 +1547,7 @@
   "model": "wagtailcore.page",
   "pk": 3,
   "fields": {
+    "locale": 1,
     "path": "000100020001",
     "depth": 3,
     "numchild": 11,
@@ -1575,6 +1577,7 @@
   "model": "wagtailcore.page",
   "pk": 34,
   "fields": {
+    "locale": 1,
     "path": "0001000200010003",
     "depth": 4,
     "numchild": 0,
@@ -1604,6 +1607,7 @@
   "model": "wagtailcore.page",
   "pk": 35,
   "fields": {
+    "locale": 1,
     "path": "0001000200010004",
     "depth": 4,
     "numchild": 0,
@@ -1633,6 +1637,7 @@
   "model": "wagtailcore.page",
   "pk": 36,
   "fields": {
+    "locale": 1,
     "path": "0001000200010005",
     "depth": 4,
     "numchild": 0,
@@ -1662,6 +1667,7 @@
   "model": "wagtailcore.page",
   "pk": 37,
   "fields": {
+    "locale": 1,
     "path": "0001000200010006",
     "depth": 4,
     "numchild": 0,
@@ -1691,6 +1697,7 @@
   "model": "wagtailcore.page",
   "pk": 39,
   "fields": {
+    "locale": 1,
     "path": "0001000200010008",
     "depth": 4,
     "numchild": 0,
@@ -1720,6 +1727,7 @@
   "model": "wagtailcore.page",
   "pk": 40,
   "fields": {
+    "locale": 1,
     "path": "0001000200010009",
     "depth": 4,
     "numchild": 0,
@@ -1749,6 +1757,7 @@
   "model": "wagtailcore.page",
   "pk": 42,
   "fields": {
+    "locale": 1,
     "path": "000100020001000B",
     "depth": 4,
     "numchild": 0,
@@ -1778,6 +1787,7 @@
   "model": "wagtailcore.page",
   "pk": 49,
   "fields": {
+    "locale": 1,
     "path": "000100020001000I",
     "depth": 4,
     "numchild": 0,
@@ -1807,6 +1817,7 @@
   "model": "wagtailcore.page",
   "pk": 53,
   "fields": {
+    "locale": 1,
     "path": "000100020001000M",
     "depth": 4,
     "numchild": 0,
@@ -1836,6 +1847,7 @@
   "model": "wagtailcore.page",
   "pk": 57,
   "fields": {
+    "locale": 1,
     "path": "000100020001000Q",
     "depth": 4,
     "numchild": 0,
@@ -1865,6 +1877,7 @@
   "model": "wagtailcore.page",
   "pk": 59,
   "fields": {
+    "locale": 1,
     "path": "000100020001000S",
     "depth": 4,
     "numchild": 0,
@@ -1894,6 +1907,7 @@
   "model": "wagtailcore.page",
   "pk": 60,
   "fields": {
+    "locale": 1,
     "path": "00010002",
     "depth": 2,
     "numchild": 6,
@@ -1923,6 +1937,7 @@
   "model": "wagtailcore.page",
   "pk": 61,
   "fields": {
+    "locale": 1,
     "path": "000100020004",
     "depth": 3,
     "numchild": 6,
@@ -1952,6 +1967,7 @@
   "model": "wagtailcore.page",
   "pk": 62,
   "fields": {
+    "locale": 1,
     "path": "0001000200040001",
     "depth": 4,
     "numchild": 0,
@@ -1981,6 +1997,7 @@
   "model": "wagtailcore.page",
   "pk": 63,
   "fields": {
+    "locale": 1,
     "path": "000100020003",
     "depth": 3,
     "numchild": 6,
@@ -2010,6 +2027,7 @@
   "model": "wagtailcore.page",
   "pk": 64,
   "fields": {
+    "locale": 1,
     "path": "0001000200030001",
     "depth": 4,
     "numchild": 0,
@@ -2039,6 +2057,7 @@
   "model": "wagtailcore.page",
   "pk": 65,
   "fields": {
+    "locale": 1,
     "path": "0001000200030002",
     "depth": 4,
     "numchild": 0,
@@ -2068,6 +2087,7 @@
   "model": "wagtailcore.page",
   "pk": 66,
   "fields": {
+    "locale": 1,
     "path": "0001000200030003",
     "depth": 4,
     "numchild": 0,
@@ -2097,6 +2117,7 @@
   "model": "wagtailcore.page",
   "pk": 67,
   "fields": {
+    "locale": 1,
     "path": "0001000200030004",
     "depth": 4,
     "numchild": 0,
@@ -2126,6 +2147,7 @@
   "model": "wagtailcore.page",
   "pk": 68,
   "fields": {
+    "locale": 1,
     "path": "0001000200040002",
     "depth": 4,
     "numchild": 0,
@@ -2155,6 +2177,7 @@
   "model": "wagtailcore.page",
   "pk": 69,
   "fields": {
+    "locale": 1,
     "path": "000100020006",
     "depth": 3,
     "numchild": 0,
@@ -2184,6 +2207,7 @@
   "model": "wagtailcore.page",
   "pk": 70,
   "fields": {
+    "locale": 1,
     "path": "000100020005",
     "depth": 3,
     "numchild": 0,
@@ -2215,6 +2239,7 @@
   "model": "wagtailcore.page",
   "pk": 72,
   "fields": {
+    "locale": 1,
     "path": "0001000200040003",
     "depth": 4,
     "numchild": 0,
@@ -2246,6 +2271,7 @@
   "model": "wagtailcore.page",
   "pk": 73,
   "fields": {
+    "locale": 1,
     "path": "0001000200040004",
     "depth": 4,
     "numchild": 0,
@@ -2277,6 +2303,7 @@
   "model": "wagtailcore.page",
   "pk": 74,
   "fields": {
+    "locale": 1,
     "path": "0001000200040005",
     "depth": 4,
     "numchild": 0,
@@ -2308,6 +2335,7 @@
   "model": "wagtailcore.page",
   "pk": 76,
   "fields": {
+    "locale": 1,
     "path": "000100020007",
     "depth": 3,
     "numchild": 0,
@@ -2339,6 +2367,7 @@
   "model": "wagtailcore.page",
   "pk": 77,
   "fields": {
+    "locale": 1,
     "path": "0001000200040006",
     "depth": 4,
     "numchild": 0,
@@ -2370,6 +2399,7 @@
   "model": "wagtailcore.page",
   "pk": 78,
   "fields": {
+    "locale": 1,
     "path": "0001000200030005",
     "depth": 4,
     "numchild": 0,
@@ -2401,6 +2431,7 @@
   "model": "wagtailcore.page",
   "pk": 79,
   "fields": {
+    "locale": 1,
     "path": "0001000200030006",
     "depth": 4,
     "numchild": 0,
