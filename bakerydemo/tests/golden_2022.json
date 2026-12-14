@@ -1,0 +1,1164 @@
+{
+ "api_images": {
+  "items": [
+   {
+    "id": 8,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+     "download_url": "/media/original_images/roberta_johnson.jpeg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Roberta Johnson"
+   },
+   {
+    "id": 9,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+     "download_url": "/media/original_images/breads1.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Breads 1"
+   },
+   {
+    "id": 10,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/10/",
+     "download_url": "/media/original_images/breads2.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Breads 2"
+   },
+   {
+    "id": 11,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/11/",
+     "download_url": "/media/original_images/breads3.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Breads 3"
+   },
+   {
+    "id": 12,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/12/",
+     "download_url": "/media/original_images/breads4.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Breads 4"
+   },
+   {
+    "id": 14,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/14/",
+     "download_url": "/media/original_images/bread5.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Breads 5"
+   },
+   {
+    "id": 15,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/15/",
+     "download_url": "/media/original_images/bread6.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Breads 6"
+   },
+   {
+    "id": 21,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/21/",
+     "download_url": "/media/original_images/yeast.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Yeast"
+   },
+   {
+    "id": 22,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/22/",
+     "download_url": "/media/original_images/Bedouins_making_bread.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Bedouins"
+   },
+   {
+    "id": 23,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/23/",
+     "download_url": "/media/original_images/Olandshvedebrod_6082070226.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Ølandshvedebrød"
+   },
+   {
+    "id": 24,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/24/",
+     "download_url": "/media/original_images/soda_bread.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Soda Bread"
+   },
+   {
+    "id": 25,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/25/",
+     "download_url": "/media/original_images/sliced.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Sandwich Bread"
+   },
+   {
+    "id": 26,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/26/",
+     "download_url": "/media/original_images/Anadama_bread_1.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Anadama_bread"
+   },
+   {
+    "id": 28,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/28/",
+     "download_url": "/media/original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Appam"
+   },
+   {
+    "id": 29,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/29/",
+     "download_url": "/media/original_images/Arepa_asada.JPG",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Arepa"
+   },
+   {
+    "id": 30,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/30/",
+     "download_url": "/media/original_images/Bagel.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Bagel"
+   },
+   {
+    "id": 31,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/31/",
+     "download_url": "/media/original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Baguette"
+   },
+   {
+    "id": 32,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/32/",
+     "download_url": "/media/original_images/Bammies.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Bammies"
+   },
+   {
+    "id": 33,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/33/",
+     "download_url": "/media/original_images/Bazin.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Bazin"
+   },
+   {
+    "id": 34,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/34/",
+     "download_url": "/media/original_images/Bean-jam-bunanpankatori-cityjapan.JPG",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Bunanpankatori"
+   },
+   {
+    "id": 35,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/35/",
+     "download_url": "/media/original_images/Belgische_waffeln.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Belgian Waffle"
+   },
+   {
+    "id": 36,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/36/",
+     "download_url": "/media/original_images/Bolani_Afghan_bread_01.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Afghan Bolani"
+   },
+   {
+    "id": 37,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/37/",
+     "download_url": "/media/original_images/Breads_1.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Misc Breads"
+   },
+   {
+    "id": 39,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/39/",
+     "download_url": "/media/original_images/Sourdough_rye_with_walnuts.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Rye Bread"
+   },
+   {
+    "id": 40,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/40/",
+     "download_url": "/media/original_images/Bhakri_1.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Bhakri"
+   },
+   {
+    "id": 41,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/41/",
+     "download_url": "/media/original_images/sprint_crew.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Sprint Crew"
+   },
+   {
+    "id": 42,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/42/",
+     "download_url": "/media/original_images/bakingsoda.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Baking Soda"
+   },
+   {
+    "id": 43,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/43/",
+     "download_url": "/media/original_images/bostoncream.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Boston Cream Pie"
+   },
+   {
+    "id": 44,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/44/",
+     "download_url": "/media/original_images/aevar-gudmundsson-selfoss.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Image by Ævar Guðmundsson"
+   },
+   {
+    "id": 45,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/45/",
+     "download_url": "/media/original_images/reykjavik-sverrir-thorolfsson.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Image by Sverrir Thorolfsson"
+   },
+   {
+    "id": 46,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/46/",
+     "download_url": "/media/original_images/hof-cornell-university-filter.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Glacier descending near Hof"
+   },
+   {
+    "id": 47,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/47/",
+     "download_url": "/media/original_images/vik.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Old buildings above Vik"
+   },
+   {
+    "id": 48,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/48/",
+     "download_url": "/media/original_images/Hofn.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Höfn from above"
+   },
+   {
+    "id": 49,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/49/",
+     "download_url": "/media/original_images/Akranes.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Akranes"
+   },
+   {
+    "id": 51,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/51/",
+     "download_url": "/media/original_images/muddy_waters_hUPkmSW.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Muddy Waters"
+   },
+   {
+    "id": 52,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/52/",
+     "download_url": "/media/original_images/olivia_ava.jpeg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Olivia Ava"
+   },
+   {
+    "id": 53,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/images/53/",
+     "download_url": "/media/original_images/lightnin_hopkins.jpg",
+     "tags": [],
+     "type": "wagtailimages.Image"
+    },
+    "title": "Lightnin' Hopkins"
+   }
+  ],
+  "status": 200,
+  "total_count": 37
+ },
+ "api_pages": {
+  "items": [
+   {
+    "id": 3,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/3/",
+     "first_published_at": "2019-02-10T11:34:11.560000Z",
+     "html_url": "http://127.0.0.1:8000/breads/",
+     "locale": "en",
+     "slug": "breads",
+     "type": "breads.BreadsIndexPage"
+    },
+    "title": "Breads"
+   },
+   {
+    "id": 34,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/34/",
+     "first_published_at": "2019-02-10T13:00:21.882000Z",
+     "html_url": "http://127.0.0.1:8000/breads/anadama-bread/",
+     "locale": "en",
+     "slug": "anadama-bread",
+     "type": "breads.BreadPage"
+    },
+    "title": "Anadama"
+   },
+   {
+    "id": 35,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/35/",
+     "first_published_at": "2019-02-10T13:00:21.931000Z",
+     "html_url": "http://127.0.0.1:8000/breads/anpan/",
+     "locale": "en",
+     "slug": "anpan",
+     "type": "breads.BreadPage"
+    },
+    "title": "Anpan"
+   },
+   {
+    "id": 36,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/36/",
+     "first_published_at": "2019-02-10T13:00:21.980000Z",
+     "html_url": "http://127.0.0.1:8000/breads/appam-hoppers/",
+     "locale": "en",
+     "slug": "appam-hoppers",
+     "type": "breads.BreadPage"
+    },
+    "title": "Appam"
+   },
+   {
+    "id": 37,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/37/",
+     "first_published_at": "2019-02-10T13:00:22.029000Z",
+     "html_url": "http://127.0.0.1:8000/breads/arepa/",
+     "locale": "en",
+     "slug": "arepa",
+     "type": "breads.BreadPage"
+    },
+    "title": "Arepa"
+   },
+   {
+    "id": 39,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/39/",
+     "first_published_at": "2019-02-10T13:00:22.127000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bagel/",
+     "locale": "en",
+     "slug": "bagel",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bagel"
+   },
+   {
+    "id": 40,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/40/",
+     "first_published_at": "2019-02-10T13:00:22.180000Z",
+     "html_url": "http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/",
+     "locale": "en",
+     "slug": "baguette-french-stick-french-bread",
+     "type": "breads.BreadPage"
+    },
+    "title": "Baguette"
+   },
+   {
+    "id": 42,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/42/",
+     "first_published_at": "2019-02-10T13:00:22.274000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bammy/",
+     "locale": "en",
+     "slug": "bammy",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bammy"
+   },
+   {
+    "id": 49,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/49/",
+     "first_published_at": "2019-02-10T13:00:22.655000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bazin/",
+     "locale": "en",
+     "slug": "bazin",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bazin"
+   },
+   {
+    "id": 53,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/53/",
+     "first_published_at": "2019-02-10T13:00:22.866000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bhakri/",
+     "locale": "en",
+     "slug": "bhakri",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bhakri"
+   },
+   {
+    "id": 57,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/57/",
+     "first_published_at": "2019-02-10T13:00:23.065000Z",
+     "html_url": "http://127.0.0.1:8000/breads/black-bread/",
+     "locale": "en",
+     "slug": "black-bread",
+     "type": "breads.BreadPage"
+    },
+    "title": "Black bread"
+   },
+   {
+    "id": 59,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/59/",
+     "first_published_at": "2019-02-10T13:00:23.169000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bolani/",
+     "locale": "en",
+     "slug": "bolani",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bolani"
+   },
+   {
+    "id": 60,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+     "first_published_at": "2019-02-10T16:24:31.388000Z",
+     "html_url": "http://127.0.0.1:8000/",
+     "locale": "en",
+     "slug": "home",
+     "type": "base.HomePage"
+    },
+    "title": "Welcome to the Wagtail Bakery!"
+   },
+   {
+    "id": 61,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+     "first_published_at": "2019-02-10T16:25:47.179000Z",
+     "html_url": "http://127.0.0.1:8000/blog/",
+     "locale": "en",
+     "slug": "blog",
+     "type": "blog.BlogIndexPage"
+    },
+    "title": "Blog"
+   },
+   {
+    "id": 62,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/62/",
+     "first_published_at": "2019-02-10T16:26:58.040000Z",
+     "html_url": "http://127.0.0.1:8000/blog/wild-yeast/",
+     "locale": "en",
+     "slug": "wild-yeast",
+     "type": "blog.BlogPage"
+    },
+    "title": "Tracking Wild Yeast"
+   },
+   {
+    "id": 63,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/63/",
+     "first_published_at": "2019-02-10T16:39:04.527000Z",
+     "html_url": "http://127.0.0.1:8000/locations/",
+     "locale": "en",
+     "slug": "locations",
+     "type": "locations.LocationsIndexPage"
+    },
+    "title": "Locations"
+   },
+   {
+    "id": 64,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/64/",
+     "first_published_at": "2019-02-10T16:39:55.909000Z",
+     "html_url": "http://127.0.0.1:8000/locations/new-york/",
+     "locale": "en",
+     "slug": "new-york",
+     "type": "locations.LocationPage"
+    },
+    "title": "Hof"
+   },
+   {
+    "id": 65,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/65/",
+     "first_published_at": "2019-02-11T23:10:22.386000Z",
+     "html_url": "http://127.0.0.1:8000/locations/reykjavik/",
+     "locale": "en",
+     "slug": "reykjavik",
+     "type": "locations.LocationPage"
+    },
+    "title": "Reykjavik"
+   },
+   {
+    "id": 66,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/66/",
+     "first_published_at": "2019-02-11T23:13:20.488000Z",
+     "html_url": "http://127.0.0.1:8000/locations/london/",
+     "locale": "en",
+     "slug": "london",
+     "type": "locations.LocationPage"
+    },
+    "title": "Vik"
+   },
+   {
+    "id": 67,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/67/",
+     "first_published_at": "2019-02-11T23:15:58.149000Z",
+     "html_url": "http://127.0.0.1:8000/locations/wellington/",
+     "locale": "en",
+     "slug": "wellington",
+     "type": "locations.LocationPage"
+    },
+    "title": "Selfoss"
+   },
+   {
+    "id": 68,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/68/",
+     "first_published_at": "2019-02-15T07:42:52.978000Z",
+     "html_url": "http://127.0.0.1:8000/blog/bread-circuses/",
+     "locale": "en",
+     "slug": "bread-circuses",
+     "type": "blog.BlogPage"
+    },
+    "title": "Bread and Circuses"
+   },
+   {
+    "id": 69,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/69/",
+     "first_published_at": "2019-02-15T16:55:56.085000Z",
+     "html_url": "http://127.0.0.1:8000/contact-us/",
+     "locale": "en",
+     "slug": "contact-us",
+     "type": "base.FormPage"
+    },
+    "title": "Contact Us"
+   },
+   {
+    "id": 70,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/70/",
+     "first_published_at": "2019-02-17T07:51:47.230000Z",
+     "html_url": "http://127.0.0.1:8000/gallery/",
+     "locale": "en",
+     "slug": "gallery",
+     "type": "base.GalleryPage"
+    },
+    "title": "Gallery"
+   },
+   {
+    "id": 72,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/72/",
+     "first_published_at": "2019-02-21T08:07:11.832000Z",
+     "html_url": "http://127.0.0.1:8000/blog/icelandic-baking/",
+     "locale": "en",
+     "slug": "icelandic-baking",
+     "type": "blog.BlogPage"
+    },
+    "title": "The Great Icelandic Baking Show"
+   },
+   {
+    "id": 73,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/73/",
+     "first_published_at": "2019-02-21T08:12:04.176000Z",
+     "html_url": "http://127.0.0.1:8000/blog/joy-baking-soda/",
+     "locale": "en",
+     "slug": "joy-baking-soda",
+     "type": "blog.BlogPage"
+    },
+    "title": "The Joy of (Baking) Soda"
+   },
+   {
+    "id": 74,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/74/",
+     "first_published_at": "2019-02-21T08:17:21.604000Z",
+     "html_url": "http://127.0.0.1:8000/blog/sliced-bread/",
+     "locale": "en",
+     "slug": "sliced-bread",
+     "type": "blog.BlogPage"
+    },
+    "title": "The Greatest Thing Since Sliced Bread"
+   },
+   {
+    "id": 76,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/76/",
+     "first_published_at": "2019-03-17T07:03:16.637000Z",
+     "html_url": "http://127.0.0.1:8000/about/",
+     "locale": "en",
+     "slug": "about",
+     "type": "base.StandardPage"
+    },
+    "title": "About"
+   },
+   {
+    "id": 77,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/77/",
+     "first_published_at": "2019-03-22T06:31:05.324000Z",
+     "html_url": "http://127.0.0.1:8000/blog/desserts-benefits/",
+     "locale": "en",
+     "slug": "desserts-benefits",
+     "type": "blog.BlogPage"
+    },
+    "title": "Desserts with Benefits"
+   },
+   {
+    "id": 78,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/78/",
+     "first_published_at": "2019-02-11T23:10:22.386000Z",
+     "html_url": "http://127.0.0.1:8000/locations/hofn/",
+     "locale": "en",
+     "slug": "hofn",
+     "type": "locations.LocationPage"
+    },
+    "title": "Höfn"
+   },
+   {
+    "id": 79,
+    "meta": {
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/79/",
+     "first_published_at": "2019-02-11T23:10:22.386000Z",
+     "html_url": "http://127.0.0.1:8000/locations/akranes/",
+     "locale": "en",
+     "slug": "akranes",
+     "type": "locations.LocationPage"
+    },
+    "title": "Akranes"
+   }
+  ],
+  "status": 200,
+  "total_count": 30
+ },
+ "api_pages_detail": {
+  "items": [
+   {
+    "id": 34,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/34/",
+     "first_published_at": "2019-02-10T13:00:21.882000Z",
+     "html_url": "http://127.0.0.1:8000/breads/anadama-bread/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "anadama-bread",
+     "type": "breads.BreadPage"
+    },
+    "title": "Anadama"
+   },
+   {
+    "id": 35,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/35/",
+     "first_published_at": "2019-02-10T13:00:21.931000Z",
+     "html_url": "http://127.0.0.1:8000/breads/anpan/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "anpan",
+     "type": "breads.BreadPage"
+    },
+    "title": "Anpan"
+   },
+   {
+    "id": 36,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/36/",
+     "first_published_at": "2019-02-10T13:00:21.980000Z",
+     "html_url": "http://127.0.0.1:8000/breads/appam-hoppers/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "appam-hoppers",
+     "type": "breads.BreadPage"
+    },
+    "title": "Appam"
+   },
+   {
+    "id": 37,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/37/",
+     "first_published_at": "2019-02-10T13:00:22.029000Z",
+     "html_url": "http://127.0.0.1:8000/breads/arepa/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "arepa",
+     "type": "breads.BreadPage"
+    },
+    "title": "Arepa"
+   },
+   {
+    "id": 39,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/39/",
+     "first_published_at": "2019-02-10T13:00:22.127000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bagel/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "bagel",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bagel"
+   },
+   {
+    "id": 40,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/40/",
+     "first_published_at": "2019-02-10T13:00:22.180000Z",
+     "html_url": "http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "baguette-french-stick-french-bread",
+     "type": "breads.BreadPage"
+    },
+    "title": "Baguette"
+   },
+   {
+    "id": 42,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/42/",
+     "first_published_at": "2019-02-10T13:00:22.274000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bammy/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "bammy",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bammy"
+   },
+   {
+    "id": 49,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/49/",
+     "first_published_at": "2019-02-10T13:00:22.655000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bazin/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "bazin",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bazin"
+   },
+   {
+    "id": 53,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/53/",
+     "first_published_at": "2019-02-10T13:00:22.866000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bhakri/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "bhakri",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bhakri"
+   },
+   {
+    "id": 57,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/57/",
+     "first_published_at": "2019-02-10T13:00:23.065000Z",
+     "html_url": "http://127.0.0.1:8000/breads/black-bread/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "black-bread",
+     "type": "breads.BreadPage"
+    },
+    "title": "Black bread"
+   },
+   {
+    "id": 59,
+    "meta": {
+     "alias_of": null,
+     "detail_url": "http://127.0.0.1:8000/api/v2/pages/59/",
+     "first_published_at": "2019-02-10T13:00:23.169000Z",
+     "html_url": "http://127.0.0.1:8000/breads/bolani/",
+     "locale": "en",
+     "search_description": "",
+     "seo_title": "",
+     "show_in_menus": false,
+     "slug": "bolani",
+     "type": "breads.BreadPage"
+    },
+    "title": "Bolani"
+   }
+  ],
+  "status": 200,
+  "total_count": 11
+ },
+ "blog_by_tag": {
+  "baking": [
+   200,
+   [
+    "The Greatest Thing Since Sliced Bread"
+   ]
+  ],
+  "dessert": [
+   200,
+   [
+    "Desserts with Benefits"
+   ]
+  ],
+  "fermentation": [
+   200,
+   [
+    "Tracking Wild Yeast",
+    "The Great Icelandic Baking Show"
+   ]
+  ],
+  "fire": [
+   200,
+   [
+    "Bread and Circuses"
+   ]
+  ],
+  "grain": [
+   200,
+   [
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda"
+   ]
+  ],
+  "sandwich": [
+   200,
+   [
+    "The Greatest Thing Since Sliced Bread"
+   ]
+  ],
+  "soda": [
+   200,
+   [
+    "The Joy of (Baking) Soda"
+   ]
+  ],
+  "yeast": [
+   200,
+   [
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Joy of (Baking) Soda"
+   ]
+  ]
+ },
+ "blog_order": [
+  "The Great Icelandic Baking Show",
+  "Desserts with Benefits",
+  "Bread and Circuses",
+  "The Joy of (Baking) Soda",
+  "The Greatest Thing Since Sliced Bread",
+  "Tracking Wild Yeast"
+ ],
+ "blog_tag_links": [],
+ "bread_links": [
+  "/breads/bolani/",
+  "/breads/black-bread/",
+  "/breads/bhakri/",
+  "/breads/bazin/",
+  "/breads/bammy/",
+  "/breads/baguette-french-stick-french-bread/",
+  "/breads/bagel/",
+  "/breads/arepa/",
+  "/breads/appam-hoppers/",
+  "/breads/anpan/",
+  "/breads/anadama-bread/"
+ ],
+ "breads": {
+  "/breads/anadama-bread/": [
+   "United States (New England)",
+   "Yeast bread"
+  ],
+  "/breads/anpan/": [
+   "Japan",
+   "Sweet bun"
+  ],
+  "/breads/appam-hoppers/": [
+   "India (Kerala) Sri Lanka",
+   "Varies widely"
+  ],
+  "/breads/arepa/": [
+   "South America (Northern)",
+   "Cornbread"
+  ],
+  "/breads/bagel/": [
+   "Polish/Ashkenazi Jewish",
+   "Yeast bread"
+  ],
+  "/breads/baguette-french-stick-french-bread/": [
+   "France",
+   "Yeast bread"
+  ],
+  "/breads/bammy/": [
+   "Jamaica",
+   "Flatbread"
+  ],
+  "/breads/bazin/": [
+   "Libya",
+   "Unleavened bread"
+  ],
+  "/breads/bhakri/": [
+   "India Pakistan",
+   "Unleavened Flatbread"
+  ],
+  "/breads/black-bread/": [
+   "Scandinavia",
+   "Rye bread"
+  ],
+  "/breads/bolani/": [
+   "Afghanistan",
+   "Flatbread"
+  ]
+ },
+ "image_count": 37,
+ "location_links": [
+  "/locations/akranes/",
+  "/locations/new-york/",
+  "/locations/hofn/",
+  "/locations/reykjavik/",
+  "/locations/wellington/",
+  "/locations/london/"
+ ],
+ "locations": {
+  "/locations/akranes/": {
+   "has_state_phrase": true,
+   "hours": "MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m. THUR : 9 a.m. - 10 p.m. FRI : 9 a.m. - 6 p.m. SAT : 9 a.m. - 1 p.m. SUN : Closed"
+  },
+  "/locations/hofn/": {
+   "has_state_phrase": true,
+   "hours": "MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m. THUR : 9 a.m. - 10 p.m. FRI : 9 a.m. - 6 p.m. SAT : 9 a.m. - 1 p.m. SUN : Closed"
+  },
+  "/locations/london/": {
+   "has_state_phrase": true,
+   "hours": "MON : 6 a.m. - 8 p.m. TUES : 5 a.m. - 9 p.m. WED : 8 a.m. - 6 p.m. THUR : 7 a.m. - 7 p.m. FRI : Closed SAT : 7 a.m. - 7 p.m. SUN : 9 a.m. - noon"
+  },
+  "/locations/new-york/": {
+   "has_state_phrase": true,
+   "hours": "MON : 8 a.m. - 6 p.m. TUES : 8 a.m. - 8 p.m. WED : 8 a.m. - 8 p.m. THUR : 8 a.m. - 5 p.m. FRI : 8 a.m. - 5 p.m. SAT : Closed SUN : Closed"
+  },
+  "/locations/reykjavik/": {
+   "has_state_phrase": true,
+   "hours": "MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m. THUR : 9 a.m. - 10 p.m. FRI : 9 a.m. - 6 p.m. SAT : 9 a.m. - 1 p.m. SUN : Closed"
+  },
+  "/locations/wellington/": {
+   "has_state_phrase": true,
+   "hours": "MON : 8 a.m. - 6 p.m. TUES : Closed WED : 9 a.m. - 6 p.m. THUR : 9 a.m. - 6 p.m. FRI : 9 a.m. - 6 p.m. SAT : 7 a.m. - 1 p.m. SUN : Closed"
+  }
+ },
+ "menu_labels": [
+  "Breads",
+  "Locations",
+  "Blog",
+  "Gallery",
+  "Contact Us",
+  "About"
+ ],
+ "menu_links": [
+  "/breads/",
+  "/locations/",
+  "/blog/",
+  "/gallery/",
+  "/contact-us/",
+  "/about/"
+ ],
+ "page_count": 32,
+ "search": {
+  "Reykjavik": [
+   200,
+   [
+    "/breads/",
+    "/blog/",
+    "/locations/",
+    "/locations/reykjavik/"
+   ]
+  ],
+  "bread": [
+   200,
+   [
+    "/breads/",
+    "/blog/",
+    "/breads/bagel/",
+    "/blog/bread-circuses/",
+    "/blog/icelandic-baking/",
+    "/blog/joy-baking-soda/",
+    "/blog/sliced-bread/",
+    "/locations/"
+   ]
+  ],
+  "sourdough": [
+   200,
+   [
+    "/breads/",
+    "/blog/",
+    "/blog/sliced-bread/",
+    "/locations/"
+   ]
+  ],
+  "yeast": [
+   200,
+   [
+    "/breads/",
+    "/blog/",
+    "/blog/wild-yeast/",
+    "/locations/"
+   ]
+  ],
+  "zzzz-no-such-thing": [
+   200,
+   [
+    "/breads/",
+    "/blog/",
+    "/locations/"
+   ]
+  ]
+ },
+ "status": {
+  "/": 200,
+  "/about/": 200,
+  "/blog/": 200,
+  "/breads/": 200,
+  "/contact-us/": 200,
+  "/gallery/": 200,
+  "/locations/": 200
+ },
+ "toggle_button": {
+  "aria_label": "Mobile menu",
+  "collapsed_class": true,
+  "target": "#main-navigation"
+ }
+}
